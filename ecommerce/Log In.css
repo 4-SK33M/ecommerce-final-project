@@ -1,0 +1,178 @@
+﻿@font-face {
+    font-family: 'LEMON MILK';
+    src: url('Font/LEMONMILK-Regular.oft') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Made Tommy';
+    src: url('Font/MADE TOMMY Regular_PERSONAL USE.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JONATHAN HETEGRAL';
+    src: url('Font/Jonathan Hetegral.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    background: linear-gradient(to bottom right, #C59D5F, #ffe9c7); 
+}
+
+* {
+    box-sizing: border-box;
+}
+img{
+    float: right;
+    clear: right;
+}
+/*.form_bg {
+    background-image: url('/Media/jcp_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(1px);
+    height: 100%;
+    /*opacity: 80%; Try this or filter for depth of field
+}*/
+
+.login-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 450px;
+    height: auto;
+    padding: 40px;
+    transform: translate(-50%, -50%);
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 1px solid #C59D5F;
+    background-color: #fff;
+
+      
+}
+
+    .login-box h2 {
+        margin: 0 0 30px;
+        padding: 0;
+        color: #000;
+        font-family:'LEMON MILK';
+    }
+
+    .login-box .user-box {
+        position: relative;
+        font-family: 'MADE TOMMY';
+    }
+
+        .login-box .user-box input {
+            width: 100%;
+            padding: 10px 0;
+            font-size: 16px;
+            color: blue;
+            margin-bottom: 30px;
+            margin-top: 20px;
+            border: none;
+            border-bottom: 1px solid #000;
+            outline: none;
+            background: transparent;
+
+             
+        }
+
+        .login-box .user-box label {
+            position: absolute;
+            top: 0;
+            left: 0;
+            padding: 10px 0;
+            font-size: 16px;
+            color: #000;
+            pointer-events: none;
+            transition: 0.5s;
+        }
+
+        /*.login-box .user-box input:focus ~ label,
+        .login-box .user-box input:valid ~ label {
+            top: -20px;
+            left: 0;
+            color: #03e9f4;
+            font-size: 12px;
+        }*/
+
+    .login-box form a {
+        /*display: inline-block;*/
+        position: relative;
+        padding: 10px;
+        color: red;
+        font-size: 16px;
+        text-decoration: none;
+        text-transform: uppercase;
+        overflow: hidden;
+        transition: 0.5s;
+        margin: 40px 10px 0px 0px;
+        letter-spacing: 4px;
+        text-align: center;
+        /*border: 1px solid #03e9f4;
+        background-color: white;*/
+    }
+
+#btnLog {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 5px;
+    color: #ffffff;
+    background-color: #C59D5F;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    border: none;
+
+}
+#btnSign {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 5px;
+    color: #ffffff;
+    background-color: #C59D5F;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    border: none;
+}
+    #btnLog:hover {
+        background: #C59D5F;
+        color: #FFF;
+        border-radius: 5px;
+        box-shadow: 0 0 2px #C59D5F, 0 0 2px #C59D5F, 0 0 2px #C59D5F, 0 0 1px #C59D5F;
+    }
+
+#btnSign:hover {
+    background: #958E8A;
+    color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 2px #958E8A, 0 0 2px #958E8A, 0 0 2px #958E8A, 0 0 1px #958E8A;
+}
+
+#lblTrans, #lblErr, #lblLog {
+    font-family: 'LEMON MILK';
+    color: #37F713;
+    text-align: center;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}

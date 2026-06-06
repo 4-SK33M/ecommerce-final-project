@@ -1,0 +1,22 @@
+# OS/system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment/secrets
+.env
+config.php
+config.local.php
+
+# Large/unnecessary folders
+node_modules/
+vendor/
+
+# XAMPP/server temp files
+*.tmp

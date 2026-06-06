@@ -1,0 +1,97 @@
+
+footer {
+    background: #333;
+    color: #fff;
+}
+
+.at-footer {
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-content a{
+    text-decoration: none; /* Remove underline */
+}
+
+.footer-content a:visited{
+    color: inherit; /* Inherit text color from parent for visited links */
+}
+
+.footer-section {
+    flex: 1;
+    padding: 20px;
+}
+
+.footer-section h2 {
+    color: #B3905A;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    color: #ddd;
+}
+
+.socials {
+    list-style: none;
+    padding: 0;
+    display: flex;
+}
+
+.socials a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 24px;
+    margin-right: 15px;
+    text-decoration: none; /* Remove underline */
+}
+
+.socials img{
+    width: 40px; /* Adjust the width of the social media icons */
+    height: 40px; /* Adjust the height of the social media icons */
+}
+
+.links ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.links a {
+    color: #ddd;
+    font-size: 16px;
+    text-decoration: none; /* Remove underline */
+    transition: color 0.3s; /* Add a smooth transition effect */
+}
+
+.links a:hover{
+    color: #B3905A;
+}
+
+
+.contact-form textarea {
+    width: 100%;
+    margin-top: 5px;
+    resize: none;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 10px;
+    border-top: 1px solid #444;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    color: #ddd;
+}
+

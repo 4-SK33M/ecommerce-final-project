@@ -1,0 +1,33 @@
+        .rating {
+            display: inline-block;
+            font-size: 24px;
+            unicode-bidi: bidi-override;
+            color: #ccc;
+            position: relative;
+        }
+
+        .rating > span {
+            display: inline-block;
+            position: relative;
+            width: 1.1em;
+            cursor: pointer;
+        }
+
+        .rating > span:hover:before,
+        .rating > span:hover ~ span:before {
+            content: "\2605";
+            position: absolute;
+        }
+
+        .rating > span:hover:before {
+            color: #ffcc00;
+        }
+
+        .rating > span:before {
+            content: "\2606";
+            position: absolute;
+        }
+
+        .selected {
+            color: #ffcc00;
+        }

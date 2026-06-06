@@ -1,0 +1,161 @@
+@font-face {
+    font-family: 'LEMON MILK';
+    src: url('Font/LEMONMILK-Regular.oft') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Made Tommy';
+    src: url('Font/MADE TOMMY Regular_PERSONAL USE.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JONATHAN HETEGRAL';
+    src: url('Font/Jonathan Hetegral.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* About */
+.tm-persons {
+    margin-bottom: 20px;
+}
+
+.tm-person {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+@media (min-width: 420px) {
+    .tm-person {
+        flex-direction: row;
+    }
+}
+
+.tm-person-description {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.tm-person-name {
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: #09C;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+@media (min-width: 420px) {
+    .tm-person-name {
+        margin-top: 0;
+    }
+}
+
+.tm-person-title {
+    color: #C39;
+    margin-bottom: 20px;
+}
+
+.tm-person-about {
+    margin-bottom: 20px;
+}
+
+.tm-social-link {
+    color: #626364;
+    display: inline-block;
+    border-radius: 1px;
+    background-color: transparent;
+    font-size: 1.3rem;
+    text-decoration: none;
+    width: 40px;
+    height: 40px;
+    margin-right: 0;
+    margin-bottom: 15px;
+}
+
+    .tm-social-link:hover {
+        color: white;
+        background-color: #626364;
+    }
+
+.tm-social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.tm-feature {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.tm-feature-icon {
+    color: #9f9c9c;
+    margin-bottom: 65px;
+}
+
+.tm-feature-description {
+    margin-bottom: 35px;
+    font-size: 1rem;
+}
+
+.tm-features {
+    margin-top: 35px;
+}
+
+.tm-history {
+    margin-top: 45px;
+}
+
+.tm-history-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.tm-history-img {
+    max-width: 100%;
+}
+
+@media (min-width: 768px) {
+    .tm-history-img {
+        max-width: 50%;
+    }
+
+    .tm-history-inner {
+        flex-direction: row;
+    }
+}
+
+.tm-history-title {
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: #1A6692;
+    margin-bottom: 30px;
+}
+
+.tm-history-text {
+    max-width: 480px;
+    margin: 15px auto 0;
+}
+
+.tm-history-description {
+    margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+    .tm-history-text {
+        max-width: auto;
+        margin: 0 auto 0 35px;
+    }
+}
+
